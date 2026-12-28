@@ -156,14 +156,14 @@ joserfc = ">=1.6.8"
 
 [[package]]
 name = "auto-archiver"
-version = "1.4.0"
+version = "1.4.1"
 description = "Automatically archive links to videos, images, and social media content from Google Sheets (and more)."
 optional = false
 python-versions = "<3.13,>=3.11"
 groups = ["main"]
 files = [
-    {file = "auto_archiver-1.4.0-py3-none-any.whl", hash = "sha256:8c1153f2d033444f1835d41f274be36c4269875cf85359afd6954ea28fe202bf"},
-    {file = "auto_archiver-1.4.0.tar.gz", hash = "sha256:a6755385da00a7e0be51a6846dabf8a1b8e5a7618ff2ee2bdc63f27c349ebab8"},
+    {file = "auto_archiver-1.4.1-py3-none-any.whl", hash = "sha256:b6f879568555c9d185b8fe6e8373ff0a60b2befb5571b5513da51660e567d219"},
+    {file = "auto_archiver-1.4.1.tar.gz", hash = "sha256:5ca18e455366d94fcc923830495b0462cdc5695e97757fdeaddcc23ae8b1f99b"},
 ]
 
 [package.dependencies]
@@ -1337,14 +1337,14 @@ files = [
 
 [[package]]
 name = "dnspython"
-version = "2.9.1"
+version = "2.9.2"
 description = "DNS toolkit"
 optional = false
 python-versions = ">=3.11"
 groups = ["web"]
 files = [
-    {file = "dnspython-2.9.1-py3-none-any.whl", hash = "sha256:7c81caf8de1ed57b8cfc7e0ad4f528a0b8ceace473c7eb946df195dc9def751f"},
-    {file = "dnspython-2.9.1.tar.gz", hash = "sha256:9a6d30e55f8dc63e6052597666112bff0586b95a2474a9deda03afbbf820d37a"},
+    {file = "dnspython-2.9.2-py3-none-any.whl", hash = "sha256:af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8"},
+    {file = "dnspython-2.9.2.tar.gz", hash = "sha256:8d4d39a513e649d634004ce4d39ade2352efcea472a0247535a5c2d18a9d7ba9"},
 ]
 
 [package.extras]
@@ -1514,14 +1514,14 @@ dev = ["Sphinx (==2.1.0)", "future (==0.17.1)", "numpy (==1.16.4)", "pytest (==4
 
 [[package]]
 name = "filelock"
-version = "4.2.7"
+version = "4.7.0"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "dev"]
 files = [
-    {file = "filelock-4.2.7-py3-none-any.whl", hash = "sha256:d08972bbca2b8767ee552aff877b091dd111ffb1d22de7de885766ea7d719d5e"},
-    {file = "filelock-4.2.7.tar.gz", hash = "sha256:31f6f7e3a8b6f0bd89114d30c5d5218ea1cfb63e5c4aa695b7559314a209bc7f"},
+    {file = "filelock-4.7.0-py3-none-any.whl", hash = "sha256:4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b"},
+    {file = "filelock-4.7.0.tar.gz", hash = "sha256:e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076"},
 ]
 
 [[package]]
@@ -5578,4 +5578,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.13"
-content-hash = "4e7df4fa0f827e479e429df4f707ec6c0a5179fb65ae89f84d0d2f14ad6d4be5"
+content-hash = "e8e1bad078953bc68723e96981a7a7470f5b6f14cbfaf0cb319e0c15ed1f39a2"
